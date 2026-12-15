@@ -1,0 +1,13 @@
+[Unit]
+Description=Flask app served by Gunicorn
+After=network.target
+
+[Service]
+User=jenkins
+Group=jenkins
+WorkingDirectory=/opt/flaskapp
+ExecStart=/opt/flaskapp/venv/bin/gunicorn --workers 3 --bind 127.0.0.1:5000 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
