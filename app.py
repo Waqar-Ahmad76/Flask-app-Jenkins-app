@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from Flask, deployed by Jenkins (no Docker)!"
+    return "Hello from Flask, deployed by Jenkins pipeline (no Docker)!"
 
 
 @app.route("/health")
