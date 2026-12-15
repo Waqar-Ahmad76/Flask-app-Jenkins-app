@@ -46,6 +46,20 @@ GitHub → Jenkins (EC2) → Build & Test → Deploy to /opt/flaskapp
 | `/`       | Hello from Flask, deployed by Jenkins (no Docker)!  |
 | `/health` | `{"status": "ok"}`                                  |
 
+## Screenshots
+
+### Jenkins Pipeline Stages
+<img width="1863" height="1033" alt="Screenshot From 2026-12-15 09-46-24" src="https://github.com/user-attachments/assets/d0f0148a-09c3-4b71-97bd-27973876e918" />
+
+
+### Health Check with curl
+<img width="1920" height="967" alt="Screenshot From 2026-12-15 09-46-48" src="https://github.com/user-attachments/assets/41cde301-1ae6-45d4-a940-59764321cc78" />
+
+
+### App Running in the Browser
+<img width="1920" height="1032" alt="Screenshot From 2026-12-15 09-47-31" src="https://github.com/user-attachments/assets/ff1a4d8b-87ac-418d-83b5-89d6a43cb88a" />
+
+
 ## Server Setup (one time)
 
 Install the required packages:
