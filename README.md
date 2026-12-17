@@ -1,6 +1,7 @@
 # Flask App CI/CD with Jenkins (No Docker)
 
 A simple Flask application deployed to an AWS EC2 instance using a Jenkins pipeline, without Docker. Jenkins pulls the code from GitHub, runs tests, and deploys the app as a systemd service behind Nginx.
+Read LinkedIn Post [Here](https://lnkd.in/p/dVJ5wqzV)
 
 ## Architecture
 
